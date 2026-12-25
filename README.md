@@ -25,11 +25,7 @@ Attendre que les journaux indiquent que la plateforme est prête, puis ouvrir `h
 
 Dans l’interface locale, créer un projet avec la clé `tp28-sonarqube-local`. Générer un jeton personnel pour l’analyse Maven et le garder privé.
 
-Dans une nouvelle session PowerShell, fournir le jeton à l’environnement courant. Ne pas le coller dans un fichier suivi par Git.
-
-```powershell
-$env:SONAR_TOKEN = Read-Host 'Jeton SonarQube'
-```
+Le script d’analyse demande le jeton avec une saisie masquée. Le jeton n’est pas ajouté au dépôt ni conservé dans l’environnement après le scan.
 
 ## 3. Compiler, tester et analyser
 
